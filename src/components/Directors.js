@@ -4,9 +4,18 @@ import { directors } from '../data';
 const Directors = () => {
   return (
     <div>
-      {/*{code here}*/}
+      <h1>Directors Page</h1>
+      {directors.map(director =>{
+        return <div>
+          <p> Na: {director.name}</p>
+          <ul>
+            {director.movies.map(movie => (<li>Movie: {movie}</li>))}
+          </ul>
+        </div>
+      })}
     </div>
   );
 }
+	
 
 export default Directors
